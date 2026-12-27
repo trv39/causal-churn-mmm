@@ -1,0 +1,267 @@
+{
+  "base_optimization": {
+    "solver": "CLARABEL",
+    "status": "optimal",
+    "config": {
+      "total_budget": 1367817.773,
+      "min_spend_ratio": 0.25,
+      "max_spend_ratio": 2.5,
+      "max_channel_share": 0.45,
+      "risk_aversion": 0.5
+    },
+    "allocations": {
+      "optimized": {
+        "total_spend": 1367817.7737,
+        "expected_revenue": 1559479.4976,
+        "revenue_std": 531431.9636,
+        "overall_roi": 1.140122,
+        "channel_spend": [
+          212563.4626,
+          345316.1622,
+          155095.7006,
+          138114.7036,
+          516727.7447
+        ],
+        "channel_revenue": [
+          143693.3212,
+          400451.5864,
+          300430.8664,
+          68508.7785,
+          646394.945
+        ],
+        "channel_roi": [
+          0.676002,
+          1.159667,
+          1.937068,
+          0.496028,
+          1.250939
+        ],
+        "channel_mroi": [
+          0.360981,
+          0.243248,
+          0.246543,
+          0.328588,
+          0.272608
+        ]
+      },
+      "historical_scaled": {
+        "total_spend": 1367817.773,
+        "expected_revenue": 1455090.5995,
+        "revenue_std": 488037.6948,
+        "overall_roi": 1.063804,
+        "channel_spend": [
+          251849.6073,
+          196720.0677,
+          69370.972,
+          552458.8017,
+          297418.3243
+        ],
+        "channel_revenue": [
+          156750.3086,
+          345680.6137,
+          259600.5795,
+          136154.0319,
+          556905.0658
+        ],
+        "channel_roi": [
+          0.622396,
+          1.757221,
+          3.742208,
+          0.246451,
+          1.872464
+        ],
+        "channel_mroi": [
+          0.306001,
+          0.558517,
+          0.920152,
+          0.081115,
+          0.610793
+        ]
+      },
+      "uniform": {
+        "total_spend": 1367817.773,
+        "expected_revenue": 1504089.169,
+        "revenue_std": 488020.249,
+        "overall_roi": 1.099627,
+        "channel_spend": [
+          273563.5546,
+          273563.5546,
+          273563.5546,
+          273563.5546,
+          273563.5546
+        ],
+        "channel_revenue": [
+          163115.8037,
+          379568.8816,
+          317955.8464,
+          101946.3044,
+          541502.3329
+        ],
+        "channel_roi": [
+          0.596263,
+          1.387498,
+          1.162274,
+          0.37266,
+          1.979439
+        ],
+        "channel_mroi": [
+          0.280843,
+          0.348216,
+          0.088761,
+          0.185467,
+          0.682576
+        ]
+      }
+    },
+    "uplift": {
+      "vs_historical_revenue": 104388.8981,
+      "vs_historical_pct": 7.174,
+      "vs_uniform_revenue": 55390.3286,
+      "vs_uniform_pct": 3.6826
+    },
+    "channel_plan": [
+      {
+        "channel": "Channel0_spend",
+        "historical_spend": 251849.61,
+        "optimized_spend": 212563.46,
+        "spend_delta": -39286.14,
+        "spend_delta_pct": -15.6,
+        "lower_bound": 62962.4,
+        "upper_bound": 615518.0,
+        "optimized_roi": 0.676002,
+        "optimized_mroi": 0.360981
+      },
+      {
+        "channel": "Channel1_spend",
+        "historical_spend": 196720.07,
+        "optimized_spend": 345316.16,
+        "spend_delta": 148596.09,
+        "spend_delta_pct": 75.54,
+        "lower_bound": 49180.02,
+        "upper_bound": 491800.17,
+        "optimized_roi": 1.159667,
+        "optimized_mroi": 0.243248
+      },
+      {
+        "channel": "Channel2_spend",
+        "historical_spend": 69370.97,
+        "optimized_spend": 155095.7,
+        "spend_delta": 85724.73,
+        "spend_delta_pct": 123.57,
+        "lower_bound": 17342.74,
+        "upper_bound": 173427.43,
+        "optimized_roi": 1.937068,
+        "optimized_mroi": 0.246543
+      },
+      {
+        "channel": "Channel3_spend",
+        "historical_spend": 552458.8,
+        "optimized_spend": 138114.7,
+        "spend_delta": -414344.1,
+        "spend_delta_pct": -75.0,
+        "lower_bound": 138114.7,
+        "upper_bound": 615518.0,
+        "optimized_roi": 0.496028,
+        "optimized_mroi": 0.328588
+      },
+      {
+        "channel": "Channel4_spend",
+        "historical_spend": 297418.32,
+        "optimized_spend": 516727.74,
+        "spend_delta": 219309.42,
+        "spend_delta_pct": 73.74,
+        "lower_bound": 74354.58,
+        "upper_bound": 615518.0,
+        "optimized_roi": 1.250939,
+        "optimized_mroi": 0.272608
+      }
+    ]
+  },
+  "sensitivity": {
+    "budget_sweep": [
+      {
+        "budget_multiplier": 0.75,
+        "total_budget": 1025863.33,
+        "optimized_revenue": 1440255.6429,
+        "optimized_roi": 1.403945,
+        "uplift_vs_historical_pct": 9.762,
+        "uplift_vs_uniform_pct": 4.7894
+      },
+      {
+        "budget_multiplier": 0.9,
+        "total_budget": 1231036.0,
+        "optimized_revenue": 1516949.1624,
+        "optimized_roi": 1.232254,
+        "uplift_vs_historical_pct": 8.0453,
+        "uplift_vs_uniform_pct": 4.0659
+      },
+      {
+        "budget_multiplier": 1.0,
+        "total_budget": 1367817.77,
+        "optimized_revenue": 1559479.4976,
+        "optimized_roi": 1.140122,
+        "uplift_vs_historical_pct": 7.174,
+        "uplift_vs_uniform_pct": 3.6826
+      },
+      {
+        "budget_multiplier": 1.1,
+        "total_budget": 1504599.55,
+        "optimized_revenue": 1596685.9924,
+        "optimized_roi": 1.061203,
+        "uplift_vs_historical_pct": 6.4554,
+        "uplift_vs_uniform_pct": 3.357
+      },
+      {
+        "budget_multiplier": 1.25,
+        "total_budget": 1709772.22,
+        "optimized_revenue": 1644557.7773,
+        "optimized_roi": 0.961858,
+        "uplift_vs_historical_pct": 5.5869,
+        "uplift_vs_uniform_pct": 2.9506
+      }
+    ],
+    "risk_sweep": [
+      {
+        "risk_aversion": 0.0,
+        "expected_revenue": 1563121.5041,
+        "revenue_std": 531348.2386,
+        "uplift_vs_historical_pct": 7.4243
+      },
+      {
+        "risk_aversion": 0.5,
+        "expected_revenue": 1559479.4976,
+        "revenue_std": 531431.9636,
+        "uplift_vs_historical_pct": 7.174
+      },
+      {
+        "risk_aversion": 1.0,
+        "expected_revenue": 1511607.2379,
+        "revenue_std": 525553.8801,
+        "uplift_vs_historical_pct": 3.8841
+      },
+      {
+        "risk_aversion": 1.5,
+        "expected_revenue": 1427518.8134,
+        "revenue_std": 449343.838,
+        "uplift_vs_historical_pct": -1.8949
+      },
+      {
+        "risk_aversion": 2.0,
+        "expected_revenue": 739658.4356,
+        "revenue_std": 245323.4312,
+        "uplift_vs_historical_pct": -49.1675
+      }
+    ],
+    "monte_carlo_stress_test": {
+      "n_draws": 1000,
+      "seed": 42,
+      "prob_beat_historical": 0.861,
+      "mean_uplift_vs_historical_pct": 6.4696,
+      "p05_uplift_vs_historical_pct": -4.636,
+      "p95_uplift_vs_historical_pct": 15.4422,
+      "prob_beat_uniform": 0.734,
+      "mean_uplift_vs_uniform_pct": 2.8083,
+      "p05_uplift_vs_uniform_pct": -6.0623
+    }
+  }
+}

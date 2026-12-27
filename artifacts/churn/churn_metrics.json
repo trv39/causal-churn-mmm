@@ -1,0 +1,103 @@
+{
+  "dataset_summary": {
+    "rows_after_dedup": 51047,
+    "train_rows": 32669,
+    "val_rows": 8168,
+    "test_rows": 10210,
+    "churn_rate_overall": 0.288185,
+    "raw_feature_count": 53,
+    "encoded_feature_count": 86,
+    "excluded_post_intervention_columns": [
+      "RetentionCalls",
+      "RetentionOffersAccepted",
+      "MadeCallToRetentionTeam"
+    ]
+  },
+  "models": {
+    "logistic_regression": {
+      "val": {
+        "roc_auc": 0.620842,
+        "pr_auc": 0.372547,
+        "brier_score": 0.2396,
+        "tuned_threshold": 0.44,
+        "f1_tuned": 0.477344,
+        "precision_tuned": 0.337988,
+        "recall_tuned": 0.812234,
+        "f1_at_0_50": 0.44763
+      },
+      "test": {
+        "roc_auc": 0.608087,
+        "pr_auc": 0.367442,
+        "brier_score": 0.241585,
+        "tuned_threshold": 0.44,
+        "f1_tuned": 0.463315,
+        "precision_tuned": 0.327608,
+        "recall_tuned": 0.790959,
+        "f1_at_0_50": 0.446168
+      }
+    },
+    "mlp_neural_net": {
+      "val": {
+        "roc_auc": 0.622563,
+        "pr_auc": 0.379109,
+        "brier_score": 0.198653,
+        "tuned_threshold": 0.19,
+        "f1_tuned": 0.474477,
+        "precision_tuned": 0.32263,
+        "recall_tuned": 0.896347,
+        "f1_at_0_50": 0.114286
+      },
+      "test": {
+        "roc_auc": 0.61586,
+        "pr_auc": 0.379904,
+        "brier_score": 0.199125,
+        "tuned_threshold": 0.19,
+        "f1_tuned": 0.4653,
+        "precision_tuned": 0.315866,
+        "recall_tuned": 0.883073,
+        "f1_at_0_50": 0.123068
+      }
+    },
+    "lightgbm": {
+      "best_iteration": 209,
+      "val": {
+        "roc_auc": 0.679283,
+        "pr_auc": 0.461088,
+        "brier_score": 0.187805,
+        "tuned_threshold": 0.27,
+        "f1_tuned": 0.50208,
+        "precision_tuned": 0.386021,
+        "recall_tuned": 0.717927,
+        "f1_at_0_50": 0.180688
+      },
+      "test": {
+        "roc_auc": 0.672954,
+        "pr_auc": 0.447063,
+        "brier_score": 0.189257,
+        "tuned_threshold": 0.27,
+        "f1_tuned": 0.495452,
+        "precision_tuned": 0.379685,
+        "recall_tuned": 0.71278,
+        "f1_at_0_50": 0.165934
+      }
+    }
+  },
+  "best_model_by_test_roc_auc": "lightgbm",
+  "lightgbm_top_features_by_gain": [
+    {"feature": "num__CurrentEquipmentDays", "gain": 12836.07},
+    {"feature": "num__MonthsInService", "gain": 8869.36},
+    {"feature": "num__MonthlyMinutes", "gain": 7294.39},
+    {"feature": "num__PercChangeMinutes", "gain": 6727.12},
+    {"feature": "num__TotalRecurringCharge", "gain": 4658.33},
+    {"feature": "num__PercChangeRevenues", "gain": 3718.08},
+    {"feature": "num__MonthlyRevenue", "gain": 2633.7},
+    {"feature": "num__OverageMinutes", "gain": 2512.26},
+    {"feature": "num__ServiceArea_train_freq", "gain": 2223.59},
+    {"feature": "num__AgeHH1", "gain": 2147.24},
+    {"feature": "num__OffPeakCallsInOut", "gain": 1915.1},
+    {"feature": "num__UniqueSubs", "gain": 1808.36},
+    {"feature": "num__PeakCallsInOut", "gain": 1710.2},
+    {"feature": "num__DroppedCalls", "gain": 1669.75},
+    {"feature": "num__UnansweredCalls", "gain": 1612.03}
+  ]
+}

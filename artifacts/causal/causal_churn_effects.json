@@ -1,0 +1,251 @@
+{
+  "cohort_diagnostics": {
+    "full_population_rows": 51047,
+    "naive_selection_bias_demo": {
+      "retention_caller_churn_rate": 0.45043,
+      "non_caller_churn_rate": 0.282443,
+      "naive_diff_caller_minus_noncaller": 0.167987
+    },
+    "cohort_rows": 1745,
+    "treated_count": 881,
+    "control_count": 864,
+    "naive_cohort_treated_churn": 0.410897,
+    "naive_cohort_control_churn": 0.490741,
+    "segment_cutoffs": {
+      "monthly_revenue_median": 49.65,
+      "months_in_service_median": 21.0
+    }
+  },
+  "dowhy": {
+    "estimates": {
+      "propensity_score_weighting_ate": -0.051872,
+      "linear_regression_ate": -0.057377
+    },
+    "refutations_on_linear_regression": {
+      "random_common_cause": {
+        "estimated_effect": -0.057377,
+        "new_effect": -0.057376,
+        "p_value": 0.498697
+      },
+      "placebo_treatment_permute": {
+        "estimated_effect": -0.057377,
+        "new_effect": -0.000126,
+        "p_value": 0.497993
+      },
+      "data_subset_80pct": {
+        "estimated_effect": -0.057377,
+        "new_effect": -0.054118,
+        "p_value": 0.401206
+      }
+    },
+    "unobserved_confounder_sensitivity": [
+      {
+        "effect_strength": 0.02,
+        "estimated_effect": -0.057377,
+        "new_effect": -0.05209
+      },
+      {
+        "effect_strength": 0.05,
+        "estimated_effect": -0.057377,
+        "new_effect": -0.016369
+      },
+      {
+        "effect_strength": 0.1,
+        "estimated_effect": -0.057377,
+        "new_effect": -0.05508
+      }
+    ]
+  },
+  "aipw_doubly_robust": {
+    "ate_churn_delta": -0.041365,
+    "se": 0.027179,
+    "ci_95_low": -0.094637,
+    "ci_95_high": 0.011906,
+    "propensity_overlap": {
+      "min": 0.1237,
+      "p05": 0.3031,
+      "median": 0.4844,
+      "p95": 0.8073,
+      "max": 0.95
+    },
+    "segments": [
+      {
+        "segment": "LowRev_ShortTenure",
+        "n_customers": 409,
+        "treated_rate": 0.467,
+        "control_churn_rate": 0.5413,
+        "cate_churn_delta": -0.110534,
+        "cate_se": 0.048926,
+        "cate_ci_95_low": -0.206428,
+        "cate_ci_95_high": -0.01464,
+        "mean_monthly_revenue": 31.11,
+        "expected_6m_saved_rev_per_offer": 20.63
+      },
+      {
+        "segment": "HighRev_ShortTenure",
+        "n_customers": 406,
+        "treated_rate": 0.5197,
+        "control_churn_rate": 0.5436,
+        "cate_churn_delta": -0.05972,
+        "cate_se": 0.051996,
+        "cate_ci_95_low": -0.161632,
+        "cate_ci_95_high": 0.042191,
+        "mean_monthly_revenue": 95.53,
+        "expected_6m_saved_rev_per_offer": 34.23
+      },
+      {
+        "segment": "HighRev_LongTenure",
+        "n_customers": 473,
+        "treated_rate": 0.5476,
+        "control_churn_rate": 0.4299,
+        "cate_churn_delta": -0.019529,
+        "cate_se": 0.063438,
+        "cate_ci_95_low": -0.143867,
+        "cate_ci_95_high": 0.104809,
+        "mean_monthly_revenue": 89.02,
+        "expected_6m_saved_rev_per_offer": 10.43
+      },
+      {
+        "segment": "LowRev_LongTenure",
+        "n_customers": 457,
+        "treated_rate": 0.4814,
+        "control_churn_rate": 0.4557,
+        "cate_churn_delta": 0.014244,
+        "cate_se": 0.049077,
+        "cate_ci_95_low": -0.081946,
+        "cate_ci_95_high": 0.110434,
+        "mean_monthly_revenue": 29.98,
+        "expected_6m_saved_rev_per_offer": 0.0
+      }
+    ],
+    "overlap_trimmed_0_10_to_0_90": {
+      "rows_kept": 1719,
+      "rows_dropped": 26,
+      "ate_churn_delta": -0.047207,
+      "se": 0.025441,
+      "ci_95_low": -0.097071,
+      "ci_95_high": 0.002658
+    },
+    "covariate_balance_smd": {
+      "max_abs_smd_unweighted": 0.3802,
+      "max_abs_smd_ipw_weighted": 0.0491,
+      "mean_abs_smd_unweighted": 0.1266,
+      "mean_abs_smd_ipw_weighted": 0.0268,
+      "n_balanced_below_0_10_unweighted": 7,
+      "n_balanced_below_0_10_ipw_weighted": 14,
+      "total_confounders": 14,
+      "per_feature": [
+        {
+          "feature": "MonthsInService",
+          "abs_smd_unweighted": 0.0863,
+          "abs_smd_ipw_weighted": 0.0154
+        },
+        {
+          "feature": "MonthlyRevenue",
+          "abs_smd_unweighted": 0.1153,
+          "abs_smd_ipw_weighted": 0.0365
+        },
+        {
+          "feature": "MonthlyMinutes",
+          "abs_smd_unweighted": 0.1226,
+          "abs_smd_ipw_weighted": 0.043
+        },
+        {
+          "feature": "PercChangeMinutes",
+          "abs_smd_unweighted": 0.0886,
+          "abs_smd_ipw_weighted": 0.0167
+        },
+        {
+          "feature": "PercChangeRevenues",
+          "abs_smd_unweighted": 0.0146,
+          "abs_smd_ipw_weighted": 0.035
+        },
+        {
+          "feature": "TotalRecurringCharge",
+          "abs_smd_unweighted": 0.2011,
+          "abs_smd_ipw_weighted": 0.0274
+        },
+        {
+          "feature": "OverageMinutes",
+          "abs_smd_unweighted": 0.014,
+          "abs_smd_ipw_weighted": 0.0491
+        },
+        {
+          "feature": "CustomerCareCalls",
+          "abs_smd_unweighted": 0.068,
+          "abs_smd_ipw_weighted": 0.0058
+        },
+        {
+          "feature": "DroppedBlockedCalls",
+          "abs_smd_unweighted": 0.0062,
+          "abs_smd_ipw_weighted": 0.0315
+        },
+        {
+          "feature": "CurrentEquipmentDays",
+          "abs_smd_unweighted": 0.3114,
+          "abs_smd_ipw_weighted": 0.0215
+        },
+        {
+          "feature": "CreditRatingNum",
+          "abs_smd_unweighted": 0.0566,
+          "abs_smd_ipw_weighted": 0.0112
+        },
+        {
+          "feature": "IncomeGroup",
+          "abs_smd_unweighted": 0.115,
+          "abs_smd_ipw_weighted": 0.0263
+        },
+        {
+          "feature": "ActiveSubs",
+          "abs_smd_unweighted": 0.1922,
+          "abs_smd_ipw_weighted": 0.0094
+        },
+        {
+          "feature": "RetentionCalls",
+          "abs_smd_unweighted": 0.3802,
+          "abs_smd_ipw_weighted": 0.0461
+        }
+      ]
+    },
+    "dr_learner_uplift_qini": {
+      "auuc_dr_model": 44.0712,
+      "auuc_random_baseline": 36.0913,
+      "qini_excess_over_random": 7.9798,
+      "top_40pct_mean_cate": -0.043553,
+      "bottom_40pct_mean_cate": -0.003866,
+      "uplift_spread_top_vs_bottom_40pct": 0.039688,
+      "cumulative_curve": [
+        {
+          "target_fraction": 0.2,
+          "customers_targeted": 349,
+          "dr_expected_saved_customers": 12.54,
+          "random_expected_saved_customers": 14.44
+        },
+        {
+          "target_fraction": 0.4,
+          "customers_targeted": 698,
+          "dr_expected_saved_customers": 30.4,
+          "random_expected_saved_customers": 28.87
+        },
+        {
+          "target_fraction": 0.6,
+          "customers_targeted": 1047,
+          "dr_expected_saved_customers": 69.48,
+          "random_expected_saved_customers": 43.31
+        },
+        {
+          "target_fraction": 0.8,
+          "customers_targeted": 1396,
+          "dr_expected_saved_customers": 83.24,
+          "random_expected_saved_customers": 57.75
+        },
+        {
+          "target_fraction": 1.0,
+          "customers_targeted": 1745,
+          "dr_expected_saved_customers": 72.18,
+          "random_expected_saved_customers": 72.18
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "source": "geo_all_channels.csv",
+  "rows": 6240,
+  "columns_count": 20,
+  "columns": [
+    {
+      "column": "Unnamed: 0",
+      "dtype": "int64",
+      "null_or_empty_rate": 0.0
+    },
+    {
+      "column": "geo",
+      "dtype": "str",
+      "null_or_empty_rate": 0.0
+    },
+    {
+      "column": "time",
+      "dtype": "str",
+      "null_or_empty_rate": 0.0
+    },
+    {
+      "column": "Channel0_impression",
+      "dtype": "int64",
+      "null_or_empty_rate": 0.0
+    },
+    {
+      "column": "Channel1_impression",
+      "dtype": "int64",
+      "null_or_empty_rate": 0.0
+    },
+    {
+      "column": "Channel2_impression",
+      "dtype": "int64",
+      "null_or_empty_rate": 0.0
+    },
+    {
+      "column": "Channel3_impression",
+      "dtype": "int64",
+      "null_or_empty_rate": 0.0
+    },
+    {
+      "column": "Channel4_impression",
+      "dtype": "int64",
+      "null_or_empty_rate": 0.0
+    },
+    {
+      "column": "competitor_sales_control",
+      "dtype": "float64",
+      "null_or_empty_rate": 0.0
+    },
+    {
+      "column": "sentiment_score_control",
+      "dtype": "float64",
+      "null_or_empty_rate": 0.0
+    },
+    {
+      "column": "Channel0_spend",
+      "dtype": "float64",
+      "null_or_empty_rate": 0.0
+    },
+    {
+      "column": "Channel1_spend",
+      "dtype": "float64",
+      "null_or_empty_rate": 0.0
+    },
+    {
+      "column": "Channel2_spend",
+      "dtype": "float64",
+      "null_or_empty_rate": 0.0
+    },
+    {
+      "column": "Channel3_spend",
+      "dtype": "float64",
+      "null_or_empty_rate": 0.0
+    },
+    {
+      "column": "Channel4_spend",
+      "dtype": "float64",
+      "null_or_empty_rate": 0.0
+    },
+    {
+      "column": "Organic_channel0_impression",
+      "dtype": "int64",
+      "null_or_empty_rate": 0.0
+    },
+    {
+      "column": "Promo",
+      "dtype": "float64",
+      "null_or_empty_rate": 0.0
+    },
+    {
+      "column": "conversions",
+      "dtype": "float64",
+      "null_or_empty_rate": 0.0
+    },
+    {
+      "column": "revenue_per_conversion",
+      "dtype": "float64",
+      "null_or_empty_rate": 0.0
+    },
+    {
+      "column": "population",
+      "dtype": "float64",
+      "null_or_empty_rate": 0.0
+    }
+  ],
+  "sample_row": {
+    "Unnamed: 0": 0,
+    "geo": "Geo0",
+    "time": "2021-01-25",
+    "Channel0_impression": 280668,
+    "Channel1_impression": 0,
+    "Channel2_impression": 0,
+    "Channel3_impression": 470611,
+    "Channel4_impression": 108010,
+    "competitor_sales_control": -1.3387649,
+    "sentiment_score_control": 0.11558147,
+    "Channel0_spend": 2058.0608,
+    "Channel1_spend": 0.0,
+    "Channel2_spend": 0.0,
+    "Channel3_spend": 3667.3965,
+    "Channel4_spend": 841.6044,
+    "Organic_channel0_impression": 97320,
+    "Promo": 0.0,
+    "conversions": 1954576.8,
+    "revenue_per_conversion": 0.020054754,
+    "population": 136670.94
+  }
+}

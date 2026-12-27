@@ -1,0 +1,199 @@
+{
+  "base_optimization": {
+    "solver": "HIGHS",
+    "status": "optimal",
+    "config": {
+      "offer_cost": 15.0,
+      "horizon_months": 6.0,
+      "budget_coverage_fraction": 0.5,
+      "total_budget": 13087.5,
+      "max_segment_coverage": 1.0,
+      "risk_aversion": 0.0
+    },
+    "policies": {
+      "causal_optimized": {
+        "total_offers": 815.0,
+        "total_spend": 12225.0,
+        "expected_saved_customers": 69.45,
+        "expected_gross_saved_revenue": 22336.11,
+        "expected_net_saved_revenue": 10111.11,
+        "gross_revenue_std": 12663.45,
+        "gross_roi": 1.8271,
+        "segment_coverage": [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "segment_offers": [
+          409.0,
+          406.0,
+          0.0,
+          0.0
+        ]
+      },
+      "uniform": {
+        "total_offers": 872.5,
+        "total_spend": 13087.5,
+        "expected_saved_customers": 36.09,
+        "expected_gross_saved_revenue": 13049.48,
+        "expected_net_saved_revenue": -38.02,
+        "gross_revenue_std": 10410.34,
+        "gross_roi": 0.9971,
+        "segment_coverage": [
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "segment_offers": [
+          204.5,
+          203.0,
+          236.5,
+          228.5
+        ]
+      },
+      "churn_risk_only": {
+        "total_offers": 872.5,
+        "total_spend": 13087.5,
+        "expected_saved_customers": 68.64,
+        "expected_gross_saved_revenue": 22188.78,
+        "expected_net_saved_revenue": 9101.28,
+        "gross_revenue_std": 12673.61,
+        "gross_roi": 1.6954,
+        "segment_coverage": [
+          1.0,
+          1.0,
+          0.0,
+          0.1258
+        ],
+        "segment_offers": [
+          409.0,
+          406.0,
+          0.0,
+          57.5
+        ]
+      },
+      "high_revenue_only": {
+        "total_offers": 872.5,
+        "total_spend": 13087.5,
+        "expected_saved_customers": 33.36,
+        "expected_gross_saved_revenue": 18763.49,
+        "expected_net_saved_revenue": 5675.99,
+        "gross_revenue_std": 19906.32,
+        "gross_roi": 1.4337,
+        "segment_coverage": [
+          0.0,
+          1.0,
+          0.9863,
+          0.0
+        ],
+        "segment_offers": [
+          0.0,
+          406.0,
+          466.5,
+          0.0
+        ]
+      }
+    },
+    "uplift": {
+      "net_rev_vs_uniform": 10149.13,
+      "net_rev_vs_churn_risk_only": 1009.83,
+      "net_rev_vs_high_revenue_only": 4435.12,
+      "saved_customers_vs_uniform": 33.36,
+      "saved_customers_vs_churn_risk_only": 0.81
+    },
+    "segment_plan": [
+      {
+        "segment": "LowRev_ShortTenure",
+        "n_customers": 409,
+        "cate_churn_delta": -0.110534,
+        "cate_se": 0.048926,
+        "control_churn_rate": 0.5413,
+        "mean_monthly_revenue": 31.11,
+        "expected_net_per_offer": 5.63,
+        "optimized_coverage": 1.0,
+        "optimized_offers": 409.0
+      },
+      {
+        "segment": "HighRev_ShortTenure",
+        "n_customers": 406,
+        "cate_churn_delta": -0.05972,
+        "cate_se": 0.051996,
+        "control_churn_rate": 0.5436,
+        "mean_monthly_revenue": 95.53,
+        "expected_net_per_offer": 19.23,
+        "optimized_coverage": 1.0,
+        "optimized_offers": 406.0
+      },
+      {
+        "segment": "HighRev_LongTenure",
+        "n_customers": 473,
+        "cate_churn_delta": -0.019529,
+        "cate_se": 0.063438,
+        "control_churn_rate": 0.4299,
+        "mean_monthly_revenue": 89.02,
+        "expected_net_per_offer": -4.57,
+        "optimized_coverage": 0.0,
+        "optimized_offers": 0.0
+      },
+      {
+        "segment": "LowRev_LongTenure",
+        "n_customers": 457,
+        "cate_churn_delta": 0.014244,
+        "cate_se": 0.049077,
+        "control_churn_rate": 0.4557,
+        "mean_monthly_revenue": 29.98,
+        "expected_net_per_offer": -17.56,
+        "optimized_coverage": 0.0,
+        "optimized_offers": 0.0
+      }
+    ]
+  },
+  "stress_tests": {
+    "offer_cost_sweep": [
+      {
+        "offer_cost": 10.0,
+        "causal_net_revenue": 14210.88,
+        "uniform_net_revenue": 4324.48,
+        "churn_risk_net_revenue": 13463.78,
+        "causal_roi": 2.6288,
+        "causal_offers_sent": 872.5
+      },
+      {
+        "offer_cost": 15.0,
+        "causal_net_revenue": 10111.11,
+        "uniform_net_revenue": -38.02,
+        "churn_risk_net_revenue": 9101.28,
+        "causal_roi": 1.8271,
+        "causal_offers_sent": 815.0
+      },
+      {
+        "offer_cost": 20.0,
+        "causal_net_revenue": 6036.11,
+        "uniform_net_revenue": -4400.52,
+        "churn_risk_net_revenue": 4738.78,
+        "causal_roi": 1.3703,
+        "causal_offers_sent": 815.0
+      },
+      {
+        "offer_cost": 25.0,
+        "causal_net_revenue": 3747.51,
+        "uniform_net_revenue": -8763.02,
+        "churn_risk_net_revenue": 376.28,
+        "causal_roi": 1.3692,
+        "causal_offers_sent": 406.0
+      }
+    ],
+    "monte_carlo_cate_stress_test": {
+      "n_draws": 1000,
+      "seed": 42,
+      "prob_positive_net_revenue": 0.784,
+      "prob_beat_uniform": 0.825,
+      "prob_beat_churn_risk_only": 0.979,
+      "p05_causal_net_revenue": -10261.25,
+      "median_causal_net_revenue": 9940.24,
+      "p95_causal_net_revenue": 31766.39
+    }
+  }
+}

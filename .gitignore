@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+kaggle.json
+data/raw/
+data/processed/
+*.csv
+*.parquet
+*.pkl
+*.joblib
+.DS_Store
+notes/
+interview_prep/
+*.local.md

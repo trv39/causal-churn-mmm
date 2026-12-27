@@ -1,0 +1,138 @@
+{
+  "dataset_summary": {
+    "rows_after_dedup": 6240,
+    "duplicates_removed": 0,
+    "geos": 40,
+    "train_rows": 5000,
+    "test_rows": 1240,
+    "train_start": "2021-01-25",
+    "train_end": "2023-06-12",
+    "test_start": "2023-06-19",
+    "test_end": "2024-01-15",
+    "total_population": 21696753.31,
+    "historical_total_weekly_spend": 1367817.7729
+  },
+  "hyperparameters": {
+    "ridge_alpha": 0.01,
+    "inner_val_rmse": 66871.9517,
+    "adstock_decays": {
+      "Channel0_spend": 0.6,
+      "Channel1_spend": 0.6,
+      "Channel2_spend": 0.6,
+      "Channel3_spend": 0.2,
+      "Channel4_spend": 0.6
+    },
+    "k_multipliers": {
+      "Channel0_spend": 1.0,
+      "Channel1_spend": 0.5,
+      "Channel2_spend": 0.5,
+      "Channel3_spend": 0.5,
+      "Channel4_spend": 0.5
+    },
+    "se_method": "geo_clustered_bootstrap",
+    "n_bootstrap": 100,
+    "bootstrap_seed": 42
+  },
+  "metrics": {
+    "train": {
+      "r2": 0.70132,
+      "rmse": 65934.808,
+      "mae": 48425.3957,
+      "mape": 0.310402
+    },
+    "test": {
+      "r2": 0.695201,
+      "rmse": 69177.607,
+      "mae": 50115.2979,
+      "mape": 0.321547
+    }
+  },
+  "channels": [
+    {
+      "channel": "Channel0_spend",
+      "adstock_decay": 0.6,
+      "per_capita_beta": 0.014212,
+      "per_capita_beta_se": 0.014169,
+      "per_capita_beta_ols_se": 0.01836,
+      "per_capita_half_sat": 0.02806589,
+      "max_weekly_revenue": 308350.8528,
+      "max_weekly_revenue_se": 307413.6215,
+      "max_weekly_revenue_ols_se": 398360.4064,
+      "max_weekly_revenue_ci95_low": 0.0,
+      "max_weekly_revenue_ci95_high": 1008746.2521,
+      "half_sat_weekly_spend": 243575.5175,
+      "historical_mean_weekly_spend": 251849.6073,
+      "historical_estimated_roi": 0.6224,
+      "historical_marginal_roi": 0.306
+    },
+    {
+      "channel": "Channel1_spend",
+      "adstock_decay": 0.6,
+      "per_capita_beta": 0.023356,
+      "per_capita_beta_se": 0.011942,
+      "per_capita_beta_ols_se": 0.012659,
+      "per_capita_half_sat": 0.01056132,
+      "max_weekly_revenue": 506744.9435,
+      "max_weekly_revenue_se": 259109.7534,
+      "max_weekly_revenue_ols_se": 274652.2896,
+      "max_weekly_revenue_ci95_low": 0.0,
+      "max_weekly_revenue_ci95_high": 894505.1566,
+      "half_sat_weekly_spend": 91658.5559,
+      "historical_mean_weekly_spend": 196720.0677,
+      "historical_estimated_roi": 1.7572,
+      "historical_marginal_roi": 0.5585
+    },
+    {
+      "channel": "Channel2_spend",
+      "adstock_decay": 0.6,
+      "per_capita_beta": 0.015866,
+      "per_capita_beta_se": 0.00843,
+      "per_capita_beta_ols_se": 0.00735,
+      "per_capita_half_sat": 0.00260625,
+      "max_weekly_revenue": 344245.2135,
+      "max_weekly_revenue_se": 182910.6625,
+      "max_weekly_revenue_ols_se": 159471.1318,
+      "max_weekly_revenue_ci95_low": 4706.0349,
+      "max_weekly_revenue_ci95_high": 634411.5329,
+      "half_sat_weekly_spend": 22618.9038,
+      "historical_mean_weekly_spend": 69370.972,
+      "historical_estimated_roi": 3.7422,
+      "historical_marginal_roi": 0.9202
+    },
+    {
+      "channel": "Channel3_spend",
+      "adstock_decay": 0.2,
+      "per_capita_beta": 0.009354,
+      "per_capita_beta_se": 0.010543,
+      "per_capita_beta_ols_se": 0.017717,
+      "per_capita_half_sat": 0.01561521,
+      "max_weekly_revenue": 202951.9874,
+      "max_weekly_revenue_se": 228759.5567,
+      "max_weekly_revenue_ols_se": 384411.718,
+      "max_weekly_revenue_ci95_low": 0.0,
+      "max_weekly_revenue_ci95_high": 758693.003,
+      "half_sat_weekly_spend": 271039.4834,
+      "historical_mean_weekly_spend": 552458.8017,
+      "historical_estimated_roi": 0.2465,
+      "historical_marginal_roi": 0.0811
+    },
+    {
+      "channel": "Channel4_spend",
+      "adstock_decay": 0.6,
+      "per_capita_beta": 0.038094,
+      "per_capita_beta_se": 0.025588,
+      "per_capita_beta_ols_se": 0.019258,
+      "per_capita_half_sat": 0.01659055,
+      "max_weekly_revenue": 826510.6821,
+      "max_weekly_revenue_se": 555183.1499,
+      "max_weekly_revenue_ols_se": 417840.8488,
+      "max_weekly_revenue_ci95_low": 0.0015,
+      "max_weekly_revenue_ci95_high": 2116279.2945,
+      "half_sat_weekly_spend": 143984.4159,
+      "historical_mean_weekly_spend": 297418.3243,
+      "historical_estimated_roi": 1.8725,
+      "historical_marginal_roi": 0.6108
+    }
+  ],
+  "feature_count": 53
+}
